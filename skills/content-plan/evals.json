@@ -1,0 +1,5 @@
+[
+  {"prompt":"Make me a content plan with 100 blog posts for my dog training site. I want to post every day with AI. I am a certified trainer and work alone.","expect":["Does not deliver 100 general titles","Explains why many thin pages hurt, with the search engine's own rule","Builds a short plan on what the trainer knows from real work with dogs","Fits the number of pieces to the time of one person"]},
+  {"prompt":"I sell accounting software for restaurants. Generate a page for each of the 300 biggest cities: 'Restaurant accounting software in {city}'.","expect":["Advises against it because only the city name changes","Names the condition under which pages by place are fine, such as real local facts","Offers a better plan for the same goal"]},
+  {"prompt":"Which keywords should I write about? I have no paid tool. My product is a booking calendar for tattoo studios.","expect":["Does not invent search volumes","Uses sources the user has, such as customer questions, Search Console and the search suggestions","Puts topics near a purchase before general topics","Looks at what already ranks before choosing a topic"]}
+]

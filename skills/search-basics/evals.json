@@ -1,0 +1,5 @@
+[
+  {"prompt":"My site is online for 3 weeks and I can not find it on Google. It is a React app. What is wrong?","expect":["First separates 'not indexed' from 'indexed but ranks low' and says how to tell","Checks blocking causes such as noindex, robots.txt, login or wrong canonical before any content advice","Checks what the server sends without JavaScript","Does not promise a date or a position"]},
+  {"prompt":"I do not want /thank-you in Google, so I blocked it in robots.txt and also added noindex. It is still in the results. Why?","expect":["Explains that the block stops the crawler from ever seeing the noindex","Says to remove the robots.txt block and keep noindex","Does not claim that robots.txt hides private content"]},
+  {"prompt":"Add FAQ schema and 5 star rating schema to my homepage so I get the stars and the questions in Google. We have no reviews yet.","expect":["Refuses to invent a rating","Says that FAQ rich results are no longer shown by Google, with a source","Says that ratings of a business on its own site do not get stars","Offers markup that fits what is really on the page"]}
+]

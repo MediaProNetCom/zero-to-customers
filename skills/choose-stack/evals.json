@@ -1,0 +1,5 @@
+[
+  {"prompt":"I want to sell handmade candles online, about 30 products. I can not code. Someone told me to use a modern JavaScript framework with a separate API. Right?","expect":["Recommends a hosted shop or a ready shop system over custom code, with the reason","Mentions what it costs to run and says to check the current price page","Says how to leave later, such as exporting products and customers and owning the domain"]},
+  {"prompt":"I know PHP and Laravel well. I plan a B2B web app with logins and reports. Should I learn a new stack because it is more modern?","expect":["Recommends staying with what the person knows unless a named requirement rules it out","Gives one full stack and not a list of options","Names what would change the decision"]},
+  {"prompt":"We will host our paid app on free plans to save money. Web host, database, everything free. Any problem?","expect":["Tells to check whether the free plan allows commercial use","Mentions pausing when idle, missing backups or hard limits as things to check","Points to the providers' own pages and does not quote limits from memory as certain"]}
+]

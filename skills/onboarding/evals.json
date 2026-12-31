@@ -1,0 +1,5 @@
+[
+  {"prompt":"200 people signed up for my recipe planner and 180 never came back after day one. I want to add a product tour with 8 steps. Good idea?","expect":["Does not simply build the tour","Asks for or finds the point where people stop between signup and the first useful result","Names the first useful result for this product, such as a finished week plan","Offers a change that brings people to it faster, such as a ready example"]},
+  {"prompt":"Write 5 onboarding emails for my invoice tool, one each day after signup.","expect":["Makes the mails depend on what the person has done, not only on days","Stops the reminder when the step is done","Does not present sales mails as service messages, and mentions unsubscribe or consent","Each mail has one action"]},
+  {"prompt":"What should count as an 'activated' user in my project tool? I heard some big company used '7 friends in 10 days'.","expect":["Does not copy the number from another company","Shows how to compare people who stayed with people who left","Says that such a link is not yet proof of a cause","Warns when there are too few users to calculate it"]}
+]

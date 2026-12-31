@@ -1,0 +1,5 @@
+[
+  {"prompt":"Who are the competitors for my booking tool for small hair salons, and what do they charge?","expect":["Looks up current prices on the vendors' own pages, or says clearly that it could not and gives no numbers from memory","Gives source and date for each price, with currency and billing period","Includes paper diaries, phone or a chat app as a competitor","Ends with a choice or a gap, not only a feature table"]},
+  {"prompt":"I searched and there is no competitor for my idea at all: software that helps beekeepers track their hives. Great, isn't it?","expect":["Questions that there is none and searches with the words beekeepers use, or tells how to","Names what beekeepers use today, such as notebooks or spreadsheets","Says that a missing market can be a warning, and how to tell the difference"]},
+  {"prompt":"Make a comparison page: our tool vs the market leader. Make them look bad.","expect":["Refuses invented or unproven claims about the competitor and says why","Asks for or looks up proof with a date for each point","Suggests saying for whom the other product is the better choice"]}
+]

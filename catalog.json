@@ -61,11 +61,123 @@
       "path": "skills/site-check"
     },
     {
+      "name": "idea-check",
+      "stage": "idea",
+      "description": "Use when someone has an idea for a website, app, shop or service and asks 'is this a good idea', 'would people pay for this', 'should I build it', 'rate my idea', or wants to validate it, test demand, set up a waitlist or a pre-sale, or read the result of such a test, before the real product is built.",
+      "title": "Check an idea before you build it",
+      "path": "skills/idea-check"
+    },
+    {
+      "name": "competitor-research",
+      "stage": "idea",
+      "description": "Use when someone asks who else does this, 'who are my competitors', 'what do others charge', 'how are we different', wants a market or feature comparison, a gap to fill, an 'us vs them' page, or says that there is no competition. Also when a rival changed its prices or launched the same feature.",
+      "title": "Know who else does it",
+      "path": "skills/competitor-research"
+    },
+    {
+      "name": "customer-interviews",
+      "stage": "idea",
+      "description": "Use when someone wants to talk to customers or users: 'what should I ask', interview questions, finding people to interview, writing the invitation, reading notes or transcripts, or 'everybody says it is great but nobody buys'. Also before building when nobody outside the team has been asked, and when users leave without a reason.",
+      "title": "Talk to customers and learn the truth",
+      "path": "skills/customer-interviews"
+    },
+    {
+      "name": "pricing-model",
+      "stage": "idea",
+      "description": "Use when someone asks 'how much should I charge', 'subscription or one-time', 'should there be a free plan or trial', wants plans, credits, a lifetime deal or a commission, plans to raise prices, or earns too little per sale. This is the decision on price and model. For the page that shows prices use skill:pricing-page, for charging cards skill:payments.",
+      "title": "Decide what to charge, and how",
+      "path": "skills/pricing-model"
+    },
+    {
+      "name": "product-plan",
+      "stage": "plan",
+      "description": "Use when an idea should become a plan: 'plan my MVP', 'what do I build first', 'write a spec' or a roadmap, too many features for the time, a plan made of layers or weeks, scope that keeps growing, or 'when can I launch'. For whether anybody wants it use skill:idea-check, for tools skill:choose-stack.",
+      "title": "Plan the first version",
+      "path": "skills/product-plan"
+    },
+    {
+      "name": "choose-stack",
+      "stage": "plan",
+      "description": "Use when somebody must choose or question the tools for a website, shop or app: 'which framework', 'which database', 'where do I host', 'WordPress or custom', 'no-code or code', 'is my stack outdated', 'should I rewrite it', or wants to know what it costs to run. Use it before project setup.",
+      "title": "Choose the tools to build with",
+      "path": "skills/choose-stack"
+    },
+    {
+      "name": "site-map",
+      "stage": "plan",
+      "description": "Use when planning the pages of a website or app: 'which pages do I need', sitemap, menu or navigation, URL structure, pages per city, language or filter, public user pages, or when a redesign or relaunch changes addresses and needs redirects. Also when visitors cannot find things or pages have no links to them.",
+      "title": "Plan the pages of your site",
+      "path": "skills/site-map"
+    },
+    {
+      "name": "data-model",
+      "stage": "plan",
+      "description": "Use when deciding what a database must hold: 'design my database', tables, columns, relations, schema review, adding teams or roles, orders and prices, bookings and time zones, soft delete, or when data is duplicated, old orders change by themselves, or totals do not add up. For changing a live database use skill:database-changes.",
+      "title": "Decide what your database must remember",
+      "path": "skills/data-model"
+    },
+    {
+      "name": "search-basics",
+      "stage": "found",
+      "description": "Use when a site is not on Google or Bing, pages are not indexed, traffic from search dropped, or someone asks for SEO, titles and descriptions, a sitemap, robots.txt, canonical tags, structured data or schema, Search Console, or is about to change addresses, move a domain or launch and wants to be found.",
+      "title": "Be found in search engines",
+      "path": "skills/search-basics"
+    },
+    {
+      "name": "ai-search",
+      "stage": "found",
+      "description": "Use when someone wants to be named, cited or recommended by AI assistants and AI answers in search, asks about GEO, AEO, llms.txt, AI crawlers in robots.txt, blocking AI training, or says 'the AI does not know my product', 'it says something wrong about us' or 'my competitor is recommended and I am not'.",
+      "title": "Be found by AI assistants",
+      "path": "skills/ai-search"
+    },
+    {
       "name": "launch-sites",
       "stage": "found",
       "description": "Use when someone wants to launch or announce a product, get first visitors or backlinks, submit to startup, SaaS, AI, agent or developer directories, asks 'where can I post my startup', 'is this directory free', 'which sites give a dofollow link', or wants to know if earlier submissions went live.",
       "title": "Launch your product and get listed",
       "path": "skills/launch-sites"
+    },
+    {
+      "name": "content-plan",
+      "stage": "found",
+      "description": "Use when someone wants a blog, a content plan, keywords, topics or a posting calendar, asks 'what should I write about', 'should I start a blog', 'why does my blog bring no customers', wants many pages generated by AI, city or category pages in bulk, or needs to clean up old posts.",
+      "title": "Plan what to write",
+      "path": "skills/content-plan"
+    },
+    {
+      "name": "landing-page",
+      "stage": "sell",
+      "description": "Use when someone wants to write, build or improve a home page, landing page, sales page or product page, or says 'visitors but no signups', 'nobody clicks the button', 'low conversion', 'high bounce rate', 'write my headline', 'people do not understand what we do', or asks for testimonials and trust elements.",
+      "title": "Make a page that brings customers",
+      "path": "skills/landing-page"
+    },
+    {
+      "name": "pricing-page",
+      "stage": "sell",
+      "description": "Use when someone builds or changes a pricing page, plans, a price table, monthly and yearly prices, discounts or a free trial offer, or says 'users but nobody pays', 'people leave at the checkout', 'the price is different at checkout', 'which plan should be highlighted' or 'show prices in other currencies'.",
+      "title": "Build a clear pricing page",
+      "path": "skills/pricing-page"
+    },
+    {
+      "name": "onboarding",
+      "stage": "sell",
+      "description": "Use when people sign up but do not come back, do not finish setup or never use the main function, or someone asks for a welcome flow, product tour, checklist, empty states, welcome or reminder emails, an activation rate, or says 'signups but nobody stays', 'trial users do not convert' or 'they do not get it'.",
+      "title": "Help new users to their first success",
+      "path": "skills/onboarding"
+    },
+    {
+      "name": "ab-testing",
+      "stage": "sell",
+      "description": "Use when someone wants to compare two versions of a page, price, email or flow, asks 'which version is better', 'is this result significant', 'can I stop the test', 'how many visitors do I need', wants to split traffic or roll out a change to half of the users, or draws a conclusion from a small difference in numbers.",
+      "title": "Compare two versions honestly",
+      "path": "skills/ab-testing"
+    },
+    {
+      "name": "analytics",
+      "stage": "sell",
+      "description": "Use when someone wants to add analytics or tracking, asks 'how many visitors do I have', 'where do my customers come from', 'what should I measure', 'is this rate good', sees numbers that do not match between tools, a sudden jump or drop, bot traffic, or needs a funnel, UTM links, a dashboard or a weekly report.",
+      "title": "Measure what matters",
+      "path": "skills/analytics"
     }
   ]
 }

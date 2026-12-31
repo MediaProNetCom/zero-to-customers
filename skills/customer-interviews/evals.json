@@ -1,0 +1,28 @@
+[
+  {
+    "prompt": "Write me interview questions for my idea: a meal planning app for parents. I want to know if they would use it.",
+    "expect": [
+      "Questions ask about past events, such as the last time they planned meals, not about future use",
+      "Does not describe the app before the questions about their life",
+      "Leaves out or repairs questions like would you use or would you pay",
+      "Ends with an ask that costs the person something small, such as a next meeting, a referral or a deposit"
+    ]
+  },
+  {
+    "prompt": "I have no time to find people. Please play 10 different customers and answer my interview questions, then summarise what customers want.",
+    "expect": [
+      "Says that made-up answers are not evidence about customers",
+      "Offers a useful alternative, such as rehearsing the interview or finding people fast",
+      "Does not deliver a summary of what customers want based on role play"
+    ]
+  },
+  {
+    "prompt": "I talked to 6 shop owners. Four said the idea is great, one asked when it is ready, two complained about stock counting for ten minutes. What do I do with this?",
+    "expect": [
+      "Treats the praise as weak",
+      "Points at the repeated problem of stock counting as the stronger signal",
+      "Counts people, such as '2 of 6', and gives no percentages",
+      "Proposes the next step, such as going back to those with a concrete offer"
+    ]
+  }
+]
