@@ -18,7 +18,21 @@ The last one picks from 246 places where you can list a product for free, and lo
 
 ## Use it with your AI agent
 
-The skills follow the open [Agent Skills](https://agentskills.io) format: a folder with a `SKILL.md`. Copy the folders you want into the skills folder of your agent, or of your project. Then ask in plain words. You do not need to know the name of a skill.
+In your project folder:
+
+```
+npx skills add MediaProNetCom/zero-to-customers
+```
+
+This open [tool](https://github.com/vercel-labs/skills) is made by others. It asks which skills you want and for which agent. Prefer no tool? Copy the folders you want from `skills/` into the skills folder of your agent. The format is the open [Agent Skills](https://agentskills.io) standard: a folder with a `SKILL.md`.
+
+Then ask in plain words. You do not need to know the name of a skill:
+
+> What should I do next?
+
+> Check https://my-site.example and fix the worst problem first.
+
+> Can one customer see the data of another in my app?
 
 ## The way from zero to customers
 
