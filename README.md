@@ -48,7 +48,7 @@ The skills follow the open [Agent Skills](https://agentskills.io) format: a fold
 
 The same agent answered the same questions with and without each skill, and a second call checked the answers without knowing which was which. On average **72%** of the points were met without a skill and **92%** with it. All numbers: [results.json](results.json).
 
-Read them with care: two or three questions per skill, two or three runs, written by us, one agent, text answers only. Two skills (`phone-first`, `file-uploads`) showed no gain with that strong agent and a clear one with a smaller agent. Repeat it with your own agent: `scripts/eval.mjs`.
+Read them with care: two or three questions per skill, two or three runs, written by us, one agent, text answers only. With that strong agent, three skills gained little or nothing (`phone-first`, `file-uploads`, `customer-interviews`). With a smaller agent the first two gained clearly. Repeat it with your own agent: `scripts/eval.mjs`.
 
 ## Safe to read, safe to run
 

@@ -1,5 +1,8 @@
 #!/bin/sh
+# Any failure stops the push.
 set -e
 node scripts/leak-guard.mjs --all
 node scripts/leak-guard.mjs --history
+if command -v gitleaks >/dev/null 2>&1; then gitleaks git . --no-banner --redact >/dev/null 2>&1 || { echo "gitleaks found something: run gitleaks git . --redact -v"; exit 1; }; fi
+node scripts/validate.mjs >/dev/null || { echo "Skills do not pass: run npm run check"; exit 1; }
 node --test tests/*.test.mjs >/dev/null || { echo "Tests fail: run npm test"; exit 1; }
