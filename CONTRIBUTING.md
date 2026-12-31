@@ -18,7 +18,7 @@ skills/<name>/
 1. Write `evals.json` first: real requests, as a person would type them, and what a good answer must hold.
 2. Ask an agent without the skill. Note what it gets wrong, skips or makes up.
 3. Write `SKILL.md` against exactly those faults.
-4. Ask again with the skill. No difference: change it or drop it.
+4. Ask again with the skill. No difference: change it or drop it. `scripts/eval.mjs` does steps 2 and 4 for you, with a blind judge.
 
 ## SKILL.md
 

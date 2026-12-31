@@ -28,7 +28,7 @@ Look at the live site from outside, the way a visitor, a search engine and an at
 | robots.txt blocks a bot | Somebody chose that, maybe on purpose | A fault. Ask |
 | ???? | Could not be read | Good or bad. Say "not checked" |
 
-**A public key in the page:** some keys are made to be public, such as publishable payment keys and map keys limited to a domain. The tool only reports formats that are secret. When it reports one, treat it as already copied: replace it at the provider first, then remove it (`skill:secrets-safety`).
+**A public key in the page:** some keys are made to be public, such as publishable payment keys and map keys limited to a domain. The tool only reports formats that are secret. When it reports one, treat it as already copied: shut it off at the provider first, in every case, even when payments stop for a while. Only then change the code (`skill:secrets-safety`). Then read the provider's log for use that was not yours.
 
 ## Not covered
 

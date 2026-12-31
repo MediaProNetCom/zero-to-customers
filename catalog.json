@@ -59,6 +59,13 @@
       "description": "Use when a website is online and someone asks if it is safe, fast, findable or ready to launch, wants an audit or a health check, sees 'my site is not on Google', 'mails go to spam' or 'is my key exposed', or after a deploy to see that nothing broke.",
       "title": "Check a live website",
       "path": "skills/site-check"
+    },
+    {
+      "name": "launch-sites",
+      "stage": "found",
+      "description": "Use when someone wants to launch or announce a product, get first visitors or backlinks, submit to startup, SaaS, AI, agent or developer directories, asks 'where can I post my startup', 'is this directory free', 'which sites give a dofollow link', or wants to know if earlier submissions went live.",
+      "title": "Launch your product and get listed",
+      "path": "skills/launch-sites"
     }
   ]
 }

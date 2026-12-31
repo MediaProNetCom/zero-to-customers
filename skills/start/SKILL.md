@@ -18,11 +18,11 @@ Find out where the project stands, then do the one step that matters most now. T
    - What should be true in four weeks?
    If the user has already said it, skip the question. If they do not answer, write down your assumption and go on.
 3. **Place the project** with the table below. Take the first row that is true.
-4. **Say it in this shape**, and nothing longer:
+4. **Say it in this shape**, at most 200 words in all. How to do the step comes when you start it, not here:
    - *Where you are:* one sentence.
-   - *Next step:* one thing, why it comes first, how long it is in work, not in calendar promises.
+   - *Next step:* one thing and why it comes first.
    - *After that:* at most three more, one line each.
-   - *Can wait:* what the user may worry about but does not need yet.
+   - *Can wait:* what does not matter yet. Always name here what the user asked for if it is a later step.
 5. **Start the next step** with its skill, unless it costs money, publishes something, deletes data or changes a live system. For those, ask first.
 
 ## What comes first

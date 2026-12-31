@@ -21,7 +21,7 @@ test('finds what must not be published', () => {
 })
 
 test('lets documentation values through', () => {
-  for (const line of ['you@example.com', '203.0.113.7', '127.0.0.1:3000', 'postgres://user:password@localhost/app', '/home/you/app', 'version 1.2.3', 'git@github.com:a/b.git', 'STRIPE_SECRET_KEY=sk_live_...'])
+  for (const line of ['you@example.com', '203.0.113.7', '127.0.0.1:3000', 'postgres://user:password@localhost/app', '/home/you/app', 'https://shop.example/home/products/new', 'version 1.2.3', 'git@github.com:a/b.git', 'STRIPE_SECRET_KEY=sk_live_...'])
     assert.deepEqual(scanLine(line), [], line)
 })
 

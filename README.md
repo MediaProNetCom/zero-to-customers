@@ -13,7 +13,10 @@ Needs [Node](https://nodejs.org) 18 or newer. No install, no account, nothing is
 ```
 node skills/site-check/scripts/check.mjs https://your-site.example
 node skills/start/scripts/scan-project.mjs path/to/your/project
+node skills/launch-sites/scripts/pick.mjs --kind launch --no-badge --verify
 ```
+
+The last one picks from 246 places where you can list a product for free, and looks whether their submit pages still answer.
 
 ## Use it with your AI agent
 
@@ -48,4 +51,6 @@ Skills are instructions that an agent follows, so read them before you use them,
 
 Ideas and corrections are welcome: see [CONTRIBUTING.md](CONTRIBUTING.md).
 
-Made by Serghei Pogor. [MIT license](LICENSE).
+Made by Serghei Pogor, who also runs the startup directories [CodeTrendy](https://codetrendy.com), [MediaProNet](https://mediapronet.com) and [SitePatent](https://sitepatent.com).
+
+[MIT license](LICENSE).

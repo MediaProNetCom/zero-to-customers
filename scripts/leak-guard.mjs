@@ -23,7 +23,7 @@ export const RULES = [
   ['google key', /\bAIza[0-9A-Za-z_-]{35}\b/],
   ['signed token', /\beyJ[\w-]{12,}\.eyJ[\w-]{12,}\.[\w-]{12,}/],
   ['password in address', /\b[a-z][a-z0-9+.-]*:\/\/[^\s:/@<>{}$]+:(?!password@|pass@|\*+@)[^\s@/<>{}$]{4,}@/i],
-  ['home folder path', /(?:\/Users|\/home)\/(?!you\b|user\b|name\b|runner\b|app\b)[a-z][\w.-]+/],
+  ['home folder path', /(?<![\w.-])(?:\/Users|\/home)\/(?!you\b|user\b|name\b|runner\b|app\b)[a-z][\w.-]+/],
 ]
 
 // Addresses reserved for documentation, loopback and resolvers everybody knows.
