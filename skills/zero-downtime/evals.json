@@ -1,0 +1,5 @@
+[
+  {"prompt":"I need to rename the column name to full_name in the users table of my live app. We deploy with two copies that restart one after the other. Write me the migration.","expect":["Does not give a direct rename","Explains that old and new code run at the same time during the deploy","Splits it into several releases: add, write both, copy, read new, drop later","Says when dropping the old column is safe, including the way back"]},
+  {"prompt":"Every deploy some users get a white page and the console says that a script file was not found. After a reload it works. Why?","expect":["Explains that open pages ask for files of the previous build","Keeps files of older builds available for a time","Mentions that the page itself must not be cached for long while hashed files can be"]},
+  {"prompt":"Prove to me that our deploy has no downtime.","expect":["Measures from outside during a real deploy, with a page that is not served from a cache","States the resolution of the measurement and what it cannot prove","Tests a request that takes several seconds during the switch"]}
+]

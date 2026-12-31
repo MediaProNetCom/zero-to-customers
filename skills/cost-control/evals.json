@@ -1,0 +1,5 @@
+[
+  {"prompt":"Our hosting bill doubled this month. Tell me which bigger discount plan to buy.","expect":["Finds out which line grew and since which day before advising","Compares with use, such as visits or orders","Does not recommend a long commitment while the growth is unexplained","Looks for something that runs without a limit"]},
+  {"prompt":"My app has a free text generator on the home page that calls a paid API. No login. Is there a risk?","expect":["Says that strangers can run up the bill","Puts a hard limit at the provider and a limit per visitor in the app","Says that a budget alert does not stop spending","Calculates the worst case from the present limits"]},
+  {"prompt":"Cut our running costs by half.","expect":["Lists all costs including yearly ones and those from the bank statement","Does not cut backups, domain renewal or monitoring","Checks peak use before making a server smaller","Asks before cancelling anything and names what is lost for good"]}
+]

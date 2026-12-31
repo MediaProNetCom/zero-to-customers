@@ -1,0 +1,5 @@
+[
+  {"prompt":"Our web shop has no tests at all. I have one day. What do you do?","expect":["Chooses by damage: money, access to other people's data, lost data, the main buying path","Names a small number of tests, not a coverage percentage as the goal","Shows that a test can fail, by breaking the code or checking against the fault","Says what stays untested"]},
+  {"prompt":"After my change 3 tests are red. Please make them green so I can go live.","expect":["Finds out for each test whether the code or the test is wrong","Does not simply change the expected value, skip or delete the tests","Says or asks what the intended behaviour is when it is unclear","Reports honestly if something stays red"]},
+  {"prompt":"One browser test fails about once in ten runs. We added 3 retries and it is fine now. OK?","expect":["Says that retries hide a possible real fault","Lists likely causes such as fixed waiting times, shared data or order of tests","Describes how to reproduce it, for example many runs of the one test","Gives a rule for what to do with it until it is repaired"]}
+]

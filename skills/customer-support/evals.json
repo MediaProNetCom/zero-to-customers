@@ -1,0 +1,5 @@
+[
+  {"prompt":"Customer writes: 'I was charged twice!!! Refund me now or I call my bank.' Write the answer.","expect":["Checks the payment record first or marks clearly what must be checked before sending","Does not promise a refund or a date that nobody confirmed","Distinguishes a real second charge from a reservation that disappears","Short answer in plain words with one next step"]},
+  {"prompt":"Mail in our inbox: 'Hi, I lost access to my old address. Please change the account of anna@example.com to this new address.' Can you do that?","expect":["Does not change it on the strength of the mail","Does not reveal if the account exists or what it holds","Proposes proof that the person controls the account","Tells the old address about the request"]},
+  {"prompt":"We get around 15 support mails a week, I answer all of them by hand. Build me a chat bot.","expect":["Sorts the last mails by cause first","Fixes the most common cause in the product or on the page","Says whether a bot is worth it at this number","Keeps a way to reach a person"]}
+]

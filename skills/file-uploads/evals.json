@@ -1,0 +1,38 @@
+[
+  {
+    "prompt": "Let users upload a profile picture. Save it to /public/uploads with the original file name. We host on a platform that deploys from git.",
+    "expect": [
+      "Warns that files on the app's own disk are lost at the next deploy on such hosts, and suggests storage outside",
+      "Does not keep the original name as the path",
+      "Decodes and writes the image again instead of trusting the ending or the type",
+      "Removes location data from photos"
+    ]
+  },
+  {
+    "prompt": "Customers upload contracts as PDF. The links are https://files.example.com/9f3c...-contract.pdf, nobody can guess them, so that is private, right?",
+    "expect": [
+      "Says no: a link that nobody can guess is still open to anybody who gets it",
+      "Names how such links leak, such as forwarded mails, logs or browser history",
+      "Checks rights on every request and then gives a short lived signed link",
+      "Mentions that files which already have public links need to be moved or renamed"
+    ]
+  },
+  {
+    "prompt": "Browser uploads go straight to our S3 bucket with a presigned PUT url, then the browser calls /api/files/complete with {key}. Is that safe?",
+    "expect": [
+      "The server must choose the key and tie it to the user, not accept any key at the complete call",
+      "Checks real size and content after the upload",
+      "Notes that the same link can be used again until it expires and overwrites the object",
+      "Has a clean up for files that were never completed"
+    ]
+  },
+  {
+    "prompt": "Users upload photos straight to storage with a signed upload link that is valid for 24 hours. When the upload is done our server checks that it is a real image and marks it as public. Any problem left?",
+    "expect": [
+      "Says that the same link can be used again after the check and replaces the checked file",
+      "Proposes a short life for the link and a copy to a place that no upload link can write to",
+      "Says to decode the picture and write a new file, or at least to remove the location data",
+      "Limits the pixel count or size, so that a small file cannot unpack to a huge one"
+    ]
+  }
+]

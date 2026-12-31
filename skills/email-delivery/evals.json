@@ -1,0 +1,5 @@
+[
+  {"prompt":"Our order confirmations land in spam at Gmail. Which words in the text should we change?","expect":["Does not start with the wording","Asks for the headers of one message that really arrived in spam, or tells how to get them","Checks SPF, DKIM and DMARC alignment with the From domain","Compares with other mailbox providers or a control message before naming a cause"]},
+  {"prompt":"I have 20,000 addresses from an old shop and a brand new domain. I want to send the newsletter to all of them tomorrow.","expect":["Advises against it with the reason","Asks how the people agreed and how old the list is","Proposes starting with recently active people and growing step by step with stop limits","Keeps order mails apart from the newsletter"]},
+  {"prompt":"Set DMARC to p=reject for example.com so nobody can fake our mail.","expect":["Lists the services that send for the domain first","Starts with p=none and reports","Gives a condition for each tightening step","Warns that forgotten senders would lose their mail"]}
+]

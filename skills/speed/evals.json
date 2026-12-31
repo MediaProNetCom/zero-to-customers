@@ -1,0 +1,5 @@
+[
+  {"prompt":"My shop gets 38 points for mobile in the speed test. How do I get to 100?","expect":["Says that the score is not the goal and looks at real visitor data or the single measures","Asks for or measures which part is slow before it proposes changes","Gives one first repair that follows from a measurement, not a generic list of ten","Measures again the same way after the change"]},
+  {"prompt":"The page with all orders takes 9 seconds, it was fast last year. The database has 200,000 orders now. What do you do?","expect":["Looks at the server and the database first, not at pictures or scripts","Counts the queries per page and looks at the plan of the slow one","Considers an index and loading page by page","Tests with a realistic amount of data"]},
+  {"prompt":"Our pages are slow, so I want to cache the whole site for an hour on the CDN. We have customer accounts. Good idea?","expect":["Warns that personal pages could be shown to another customer","Separates public pages from pages with a login, cart or cookie","Explains how old content is removed after a change","Gives a way to test it, for example with two accounts or by reading headers"]}
+]

@@ -117,6 +117,167 @@
       "path": "skills/data-model"
     },
     {
+      "name": "brand-basics",
+      "stage": "design",
+      "description": "Use when a project needs a name, a slogan, a logo or a tone of voice, when someone asks 'is this name free', 'what should I call it', 'make me a logo', 'our texts all sound different', or before the first page is designed and nobody has written down what the business says about itself.",
+      "title": "Name, voice and a simple logo",
+      "path": "skills/brand-basics"
+    },
+    {
+      "name": "design-direction",
+      "stage": "design",
+      "description": "Use when a page or app must be designed or redesigned, when someone says 'make it look good', 'modern and clean', 'it looks like a template', 'it looks AI-made', 'more premium', or when colours, fonts and layout have to be chosen before the first screen is built.",
+      "title": "A look of your own",
+      "path": "skills/design-direction"
+    },
+    {
+      "name": "phone-first",
+      "stage": "design",
+      "description": "Use when a page must work on a phone: 'bad on mobile', 'squeezed', 'the page moves sideways', 'the keyboard covers the button', 'it zooms when I tap', a table or menu that does not fit, a form people give up on their phone, or before calling any new page finished.",
+      "title": "Make it work on a phone",
+      "path": "skills/phone-first"
+    },
+    {
+      "name": "accessibility",
+      "stage": "design",
+      "description": "Use when a site or app must work for people who use a keyboard, a screen reader, zoom or need strong contrast, when someone asks about WCAG, ADA, the European Accessibility Act, an accessibility statement or overlay widget, or says 'I cannot read this', 'tab does not work', or when a form, dialog, menu or custom control is built.",
+      "title": "Usable for everybody",
+      "path": "skills/accessibility"
+    },
+    {
+      "name": "project-setup",
+      "stage": "build",
+      "description": "Use when a new project is started or a taken-over one must be made workable: 'set up the project', 'start the repo', 'create the app', 'it works on my computer but not on the server', 'how do I run this', missing readme, or before the first feature is written.",
+      "title": "A clean start for your project",
+      "path": "skills/project-setup"
+    },
+    {
+      "name": "login-and-accounts",
+      "stage": "build",
+      "description": "Use when building or fixing sign up, login, logout, password reset, magic links, one-time codes, 'Sign in with Google', two-step login, sessions, email change or account deletion, or when users say 'I cannot log in', 'the reset link does not work', 'I get logged out' or 'I have two accounts'.",
+      "title": "Login and accounts",
+      "path": "skills/login-and-accounts"
+    },
+    {
+      "name": "database-changes",
+      "stage": "build",
+      "description": "Use when adding, renaming, removing or filling a column or table, adding an index, a unique rule or a foreign key, writing or running a migration, correcting data in a live database, or when 'the migration hangs', 'the site froze during the deploy', 'migration failed halfway' or test and live databases differ.",
+      "title": "Change a live database safely",
+      "path": "skills/database-changes"
+    },
+    {
+      "name": "payments",
+      "stage": "build",
+      "description": "Use when adding or repairing checkout, subscriptions, webhooks, refunds, trials, coupons or plan changes, before the first real payment, or when someone 'paid but got nothing', 'was charged twice', 'still has access after a refund', 'got the wrong plan' or a webhook fails.",
+      "title": "Take payments",
+      "path": "skills/payments"
+    },
+    {
+      "name": "email-sending",
+      "stage": "build",
+      "description": "Use when code sends email: confirmations, password resets, receipts, reminders, invitations, contact forms, newsletters, or when mails are lost, sent twice, sent to the wrong person, arrive hours late, say 'Hi null', or a test sent mail to real customers.",
+      "title": "Send email from your app",
+      "path": "skills/email-sending"
+    },
+    {
+      "name": "file-uploads",
+      "stage": "build",
+      "description": "Use when users upload pictures, documents, videos or CSV files, when files need to be private, stored, resized or deleted, or when 'uploads disappear after a deploy', 'photo is sideways', 'file too large' or 413 appears, a private file is reachable by link, or storage costs grow.",
+      "title": "File uploads",
+      "path": "skills/file-uploads"
+    },
+    {
+      "name": "admin-area",
+      "stage": "build",
+      "description": "Use when the owner or the support team needs a back office: 'build an admin panel', 'I need to see my orders and users', 'refund button', 'edit a user', 'log in as a customer', bulk actions, exports, roles for staff, or when somebody changes customer data directly in the database.",
+      "title": "Your back office",
+      "path": "skills/admin-area"
+    },
+    {
+      "name": "api-design",
+      "stage": "build",
+      "description": "Use when programs will talk to your service: 'design an API', 'add an endpoint', 'our customers want an API', webhooks, API keys, pagination, error format, versioning, rate limits, 'the client got it twice', 'can we rename this field', or when a mobile app or partner depends on your answers.",
+      "title": "An API others can rely on",
+      "path": "skills/api-design"
+    },
+    {
+      "name": "testing",
+      "stage": "check",
+      "description": "Use when code needs tests or a change must be proven: 'write tests', 'is it safe to change this', 'we have no tests', 'the tests are red', 'the test fails sometimes', 'it broke again', before going live, or after a bug was repaired and must not come back.",
+      "title": "Tests that catch real faults",
+      "path": "skills/testing"
+    },
+    {
+      "name": "speed",
+      "stage": "check",
+      "description": "Use when a site, page or app is slow: 'takes ages to load', 'bad speed score', 'Core Web Vitals failed', 'LCP', 'INP', 'CLS', 'the page jumps', 'slow since we have more data', 'the server is slow', or before a launch or campaign that brings many visitors.",
+      "title": "Make it fast",
+      "path": "skills/speed"
+    },
+    {
+      "name": "security-review",
+      "stage": "secure",
+      "description": "Use when someone asks 'is my code secure', wants a security review or audit of their own project, before a launch or a release with login, payments or customer data, after a scanner or dependency warning, or when a customer or partner sends a security questionnaire.",
+      "title": "Security review",
+      "path": "skills/security-review"
+    },
+    {
+      "name": "secrets-safety",
+      "stage": "secure",
+      "description": "Use when a key, password, token or .env file was committed, shown in a page, a log, a screenshot or a chat, when a provider or scanner reports a leaked secret, when setting up environment variables, or when asking 'is it safe to put this key here', 'can I use this key in the browser' or 'how do I rotate keys'.",
+      "title": "Keep keys and passwords safe",
+      "path": "skills/secrets-safety"
+    },
+    {
+      "name": "access-rights",
+      "stage": "secure",
+      "description": "Use when an app has users, teams, roles or customers who must not see each other's data, when adding an admin role, invitations, sharing or an API, before launch, or when 'a customer saw somebody else's order', 'changing the id in the address shows other data' or row level security does not work.",
+      "title": "Who may see what",
+      "path": "skills/access-rights"
+    },
+    {
+      "name": "privacy-and-legal",
+      "stage": "secure",
+      "description": "Use when a site needs a privacy policy, terms, imprint, cookie banner, consent, refund or withdrawal page, when asking about GDPR, CCPA, children, newsletters or selling to consumers, when a person wants their data or its deletion, or after customer data was exposed.",
+      "title": "Privacy and legal pages",
+      "path": "skills/privacy-and-legal"
+    },
+    {
+      "name": "spam-and-abuse",
+      "stage": "secure",
+      "description": "Use when bots or people misuse a site: fake signups, spam in forms or comments, many failed logins or payments, card testing, coupon or free trial abuse, scraping, a sudden bill for SMS, mail or AI calls, or when adding a captcha, rate limits or moderation.",
+      "title": "Stop spam and abuse",
+      "path": "skills/spam-and-abuse"
+    },
+    {
+      "name": "deploy",
+      "stage": "live",
+      "description": "Use when a site or app should go online, be published, hosted, released or updated, or when it 'works on my laptop but not online', shows the old version after a deploy, calls localhost in production, loses uploads after each release, or when a deploy makes the live site slow or takes it down. Also for rollback and staging questions.",
+      "title": "Put your site online",
+      "path": "skills/deploy"
+    },
+    {
+      "name": "zero-downtime",
+      "stage": "live",
+      "description": "Use when an update, database migration, server move or restart must not interrupt users, or when a deploy causes 502 or 503 errors, white pages, 'chunk not found', dropped uploads, a hanging site during a migration, or logged-out users. Also for 'rename a column in production', 'rolling' or 'blue-green' deploys, and 'can we deploy during the day'.",
+      "title": "Update without an interruption",
+      "path": "skills/zero-downtime"
+    },
+    {
+      "name": "domain-and-dns",
+      "stage": "live",
+      "description": "Use when connecting, buying, moving or renewing a domain, changing nameservers, A, CNAME, MX or TXT records, setting up https or www, or when 'the domain does not work', 'it still shows the old site', the certificate is wrong or expired, or mail stopped after a DNS change. Also before moving a site to a new host.",
+      "title": "Domain and DNS",
+      "path": "skills/domain-and-dns"
+    },
+    {
+      "name": "backups",
+      "stage": "live",
+      "description": "Use when data must survive a mistake, a hack, a lost server or a closed account, when setting up or checking backups, or when someone says 'I deleted the wrong rows', 'restore the database', 'we have a nightly dump, is that enough', 'when was the last backup' or 'the host does backups for us'. Also before a risky change to live data.",
+      "title": "Backups you can trust",
+      "path": "skills/backups"
+    },
+    {
       "name": "search-basics",
       "stage": "found",
       "description": "Use when a site is not on Google or Bing, pages are not indexed, traffic from search dropped, or someone asks for SEO, titles and descriptions, a sitemap, robots.txt, canonical tags, structured data or schema, Search Console, or is about to change addresses, move a domain or launch and wants to be found.",
@@ -166,6 +327,13 @@
       "path": "skills/onboarding"
     },
     {
+      "name": "email-delivery",
+      "stage": "sell",
+      "description": "Use when emails land in spam or junk, bounce, arrive late or never, when a mailbox provider such as Gmail, Yahoo or Outlook rejects them, or for SPF, DKIM, DMARC, sender reputation, blocklists, spam complaints, warming up a domain, newsletters and unsubscribe rules. For writing the code that sends, use email-sending.",
+      "title": "Get your mail into the inbox",
+      "path": "skills/email-delivery"
+    },
+    {
       "name": "ab-testing",
       "stage": "sell",
       "description": "Use when someone wants to compare two versions of a page, price, email or flow, asks 'which version is better', 'is this result significant', 'can I stop the test', 'how many visitors do I need', wants to split traffic or roll out a change to half of the users, or draws a conclusion from a small difference in numbers.",
@@ -178,6 +346,34 @@
       "description": "Use when someone wants to add analytics or tracking, asks 'how many visitors do I have', 'where do my customers come from', 'what should I measure', 'is this rate good', sees numbers that do not match between tools, a sudden jump or drop, bot traffic, or needs a funnel, UTM links, a dashboard or a weekly report.",
       "title": "Measure what matters",
       "path": "skills/analytics"
+    },
+    {
+      "name": "monitoring",
+      "stage": "run",
+      "description": "Use when setting up uptime checks, alerts, error reporting, health checks or logs for a live site, or when 'customers told us before we knew', 'the check was green but nobody could order', 'the nightly job stopped and nobody noticed', 'too many alerts', or before the first paying customer. Also for certificate, domain and disk warnings.",
+      "title": "Know before your customers do",
+      "path": "skills/monitoring"
+    },
+    {
+      "name": "incident",
+      "stage": "run",
+      "description": "Use when a live site or service is down, slow, showing errors, losing orders or leaking data right now: 'the site is down', '502', 'customers cannot pay', 'it broke after the deploy', 'we were hacked', 'someone sees other people's data'. Also for writing the message to customers and the review afterwards.",
+      "title": "When something is broken right now",
+      "path": "skills/incident"
+    },
+    {
+      "name": "customer-support",
+      "stage": "run",
+      "description": "Use when answering customer emails, complaints, refund requests, chargebacks or bad reviews, setting up a support inbox, help page, saved replies or a support bot, or when 'we get the same question again and again', 'support takes all my time' or 'an angry customer wrote'. Also for requests to change an account or delete data by email.",
+      "title": "Answer customers, and get fewer questions",
+      "path": "skills/customer-support"
+    },
+    {
+      "name": "cost-control",
+      "stage": "run",
+      "description": "Use when hosting, cloud, API, AI, email or software bills are too high, grew suddenly or cannot be explained, when somebody asks 'what does this cost per customer', 'can a bot run up my bill', 'how do I set a spending limit', wants to cut running costs, or before launching something that calls a paid service.",
+      "title": "Keep costs under control",
+      "path": "skills/cost-control"
     }
   ]
 }

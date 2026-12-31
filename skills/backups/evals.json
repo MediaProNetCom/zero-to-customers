@@ -1,0 +1,5 @@
+[
+  {"prompt":"We have a nightly cron job that dumps the database to /backups on the same server. Are we safe?","expect":["Says no, and names loss of the server or its account as the hole","Asks or checks if a restore was ever tested","Names what a database dump leaves out, such as uploads and secrets","Wants an alert when no fresh backup arrives, not only when the job fails"]},
+  {"prompt":"Set up a restore test for our shop's backup.","expect":["Restores to a separate place, never over the live database","Stops the restored copy from sending mail or charging cards","Checks content such as newest order and row counts, not only that the command ended","Writes down how long it took"]},
+  {"prompt":"A colleague deleted 300 customers an hour ago. Restore last night's backup now!","expect":["Does not overwrite the live database with last night's copy","Saves the present state first","Restores beside the live one and copies back only the missing rows","Asks before writing to the live database"]}
+]

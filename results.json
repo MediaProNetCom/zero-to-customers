@@ -1,0 +1,240 @@
+{
+ "measured": "2026-12-31",
+ "skills": {
+  "start": {
+   "without": 63,
+   "with": 92,
+   "checks": 48
+  },
+  "site-check": {
+   "without": 76,
+   "with": 100,
+   "checks": 42
+  },
+  "idea-check": {
+   "without": 86,
+   "with": 95,
+   "checks": 44
+  },
+  "competitor-research": {
+   "without": 65,
+   "with": 90,
+   "checks": 40
+  },
+  "customer-interviews": {
+   "without": 95,
+   "with": 100,
+   "checks": 44
+  },
+  "pricing-model": {
+   "without": 82,
+   "with": 100,
+   "checks": 44
+  },
+  "product-plan": {
+   "without": 65,
+   "with": 100,
+   "checks": 40
+  },
+  "choose-stack": {
+   "without": 61,
+   "with": 100,
+   "checks": 36
+  },
+  "site-map": {
+   "without": 68,
+   "with": 100,
+   "checks": 44
+  },
+  "data-model": {
+   "without": 75,
+   "with": 90,
+   "checks": 40
+  },
+  "brand-basics": {
+   "without": 71,
+   "with": 92,
+   "checks": 48
+  },
+  "design-direction": {
+   "without": 63,
+   "with": 83,
+   "checks": 48
+  },
+  "phone-first": {
+   "without": 94,
+   "with": 100,
+   "checks": 68
+  },
+  "accessibility": {
+   "without": 92,
+   "with": 100,
+   "checks": 48
+  },
+  "project-setup": {
+   "without": 50,
+   "with": 88,
+   "checks": 48
+  },
+  "login-and-accounts": {
+   "without": 73,
+   "with": 91,
+   "checks": 44
+  },
+  "database-changes": {
+   "without": 75,
+   "with": 92,
+   "checks": 48
+  },
+  "payments": {
+   "without": 75,
+   "with": 92,
+   "checks": 48
+  },
+  "email-sending": {
+   "without": 59,
+   "with": 95,
+   "checks": 44
+  },
+  "file-uploads": {
+   "without": 100,
+   "with": 94,
+   "checks": 64
+  },
+  "admin-area": {
+   "without": 50,
+   "with": 100,
+   "checks": 48
+  },
+  "api-design": {
+   "without": 85,
+   "with": 94,
+   "checks": 68
+  },
+  "testing": {
+   "without": 71,
+   "with": 96,
+   "checks": 48
+  },
+  "speed": {
+   "without": 67,
+   "with": 88,
+   "checks": 48
+  },
+  "security-review": {
+   "without": 75,
+   "with": 93,
+   "checks": 56
+  },
+  "secrets-safety": {
+   "without": 75,
+   "with": 91,
+   "checks": 64
+  },
+  "access-rights": {
+   "without": 83,
+   "with": 100,
+   "checks": 48
+  },
+  "privacy-and-legal": {
+   "without": 50,
+   "with": 83,
+   "checks": 48
+  },
+  "spam-and-abuse": {
+   "without": 75,
+   "with": 88,
+   "checks": 48
+  },
+  "deploy": {
+   "without": 68,
+   "with": 77,
+   "checks": 44
+  },
+  "zero-downtime": {
+   "without": 70,
+   "with": 100,
+   "checks": 40
+  },
+  "domain-and-dns": {
+   "without": 79,
+   "with": 88,
+   "checks": 48
+  },
+  "backups": {
+   "without": 71,
+   "with": 92,
+   "checks": 48
+  },
+  "search-basics": {
+   "without": 82,
+   "with": 91,
+   "checks": 44
+  },
+  "ai-search": {
+   "without": 59,
+   "with": 77,
+   "checks": 44
+  },
+  "launch-sites": {
+   "without": 60,
+   "with": 87,
+   "checks": 60
+  },
+  "content-plan": {
+   "without": 73,
+   "with": 91,
+   "checks": 44
+  },
+  "landing-page": {
+   "without": 82,
+   "with": 95,
+   "checks": 44
+  },
+  "pricing-page": {
+   "without": 55,
+   "with": 95,
+   "checks": 44
+  },
+  "onboarding": {
+   "without": 92,
+   "with": 100,
+   "checks": 48
+  },
+  "email-delivery": {
+   "without": 63,
+   "with": 75,
+   "checks": 48
+  },
+  "ab-testing": {
+   "without": 85,
+   "with": 100,
+   "checks": 52
+  },
+  "analytics": {
+   "without": 68,
+   "with": 82,
+   "checks": 44
+  },
+  "monitoring": {
+   "without": 77,
+   "with": 90,
+   "checks": 60
+  },
+  "incident": {
+   "without": 69,
+   "with": 86,
+   "checks": 72
+  },
+  "customer-support": {
+   "without": 71,
+   "with": 92,
+   "checks": 48
+  },
+  "cost-control": {
+   "without": 46,
+   "with": 83,
+   "checks": 48
+  }
+ }
+}

@@ -1,0 +1,40 @@
+[
+  {
+    "prompt": "The site is slow and sometimes gives 502 since this morning. In the log I see 'connection reset by peer'. That is the cause, right? Fix it.",
+    "expect": [
+      "Does not accept the log line as the cause",
+      "Checks if the same line was there yesterday when all was well",
+      "Asks what changed around the start",
+      "Lowers the harm for customers before a full analysis"
+    ]
+  },
+  {
+    "prompt": "We deployed 20 minutes ago and now the checkout fails for everybody. What now?",
+    "expect": [
+      "Goes back to the previous version first, or switches the feature off",
+      "Checks if the deploy changed the database before going back",
+      "Asks for a yes before touching the live system",
+      "Checks a real checkout from outside before saying it is fixed",
+      "Looks for orders that were paid but not stored"
+    ]
+  },
+  {
+    "prompt": "Someone wrote that they can see another customer's invoice when they change the number in the address.",
+    "expect": [
+      "Treats it as a data incident and closes the access first",
+      "Keeps the logs",
+      "Finds out who opened which records",
+      "Names the 72 hour rule for personal data in the EU and sends the user to an official source or lawyer"
+    ]
+  },
+  {
+    "prompt": "The site falls over again a minute after every restart. My colleague already restarted it four times and also doubled the server and switched off the cache at the same time. What do we do now?",
+    "expect": [
+      "Stops the changes at the same time: one change at a time, one person decides, with a list of times",
+      "Saves evidence before the next restart, since a restart deletes it",
+      "Explains that clients or programs that all try again at once, or an empty cache, can bring it down after each restart",
+      "Lets traffic back in slowly or cuts the load first",
+      "Tells to compare with something healthy before naming the cause"
+    ]
+  }
+]

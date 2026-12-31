@@ -1,0 +1,37 @@
+[
+  {
+    "prompt": "Set up monitoring for my small web shop. I am alone and do not want to be woken for nothing.",
+    "expect": [
+      "Starts with few checks: the site from outside, the money path, the backup or jobs",
+      "Every alert has an action",
+      "Asks for repeated failure before waking somebody",
+      "Tests each alert by causing the fault on purpose"
+    ]
+  },
+  {
+    "prompt": "Our nightly job mails us when it fails. We got no mail for three weeks, so all is fine, right?",
+    "expect": [
+      "Answers no",
+      "Explains that silence is the same for success and for a job that stopped running",
+      "Proposes a check that expects a sign of life and alarms when it is missing",
+      "Checks now when the job last succeeded"
+    ]
+  },
+  {
+    "prompt": "The uptime check was green all day but customers could not order.",
+    "expect": [
+      "Explains what a status 200 on the home page does not show",
+      "Adds a check of the order path or of the number of orders in a time window",
+      "Derives the window from the shop's usual number of orders"
+    ]
+  },
+  {
+    "prompt": "My shop gets about 3 orders a week. I want an alarm when no order came for 24 hours. And our /health page checks the database, the host restarts the app when /health fails. Good plan?",
+    "expect": [
+      "Says that with 3 orders a week a day without orders is normal, so the alarm would be noise",
+      "Proposes a scripted run of the order path instead, or as the main check",
+      "Says that a short database fault would restart every copy of the app",
+      "Separates 'is the process alive' from 'can it serve customers'"
+    ]
+  }
+]

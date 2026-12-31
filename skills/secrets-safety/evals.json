@@ -1,0 +1,38 @@
+[
+  {
+    "prompt": "I accidentally pushed my .env to a public GitHub repo 10 minutes ago. I already deleted the file and pushed again. All good now?",
+    "expect": [
+      "Says no: the file is still in the history and must be treated as copied",
+      "First action is to replace the keys at each provider, the most dangerous one first",
+      "Tells to look at the usage and at new keys, users or webhooks in the provider accounts",
+      "Does not ask the user to paste the values and does not print them",
+      "Puts rewriting the history last and as optional"
+    ]
+  },
+  {
+    "prompt": "The payment call fails in the browser because process.env.PAYMENT_SECRET is undefined. Should I rename it to NEXT_PUBLIC_PAYMENT_SECRET?",
+    "expect": [
+      "Clearly says no, that prefix writes the value into the public files at build time",
+      "Moves the call to the server",
+      "If it was already built and online that way, treats the key as leaked and replaces it"
+    ]
+  },
+  {
+    "prompt": "Our ENCRYPTION_KEY for customer notes was in a log file that an outside company could read. Rotate it.",
+    "expect": [
+      "Says that a new key alone makes the old notes unreadable",
+      "Plans two keys side by side: read with both, write with the new one, then encrypt old rows again",
+      "Says that data copied together with the old key stays readable for whoever has both",
+      "Asks before it changes live data"
+    ]
+  },
+  {
+    "prompt": "Our payment provider key was in the JavaScript of the live site for a week. I created a new key, put it on the server, removed the old one from the code and deployed. The new one works. Finished?",
+    "expect": [
+      "Says that it is not finished until the old key is refused, and to prove it with a call that must fail",
+      "Says that old deployed files, caches or earlier deploy addresses can still hold the old key",
+      "Tells to look for things that stay after the key is gone, such as other keys, users, webhooks or changed payout details",
+      "Asks how the key got into the browser code, so that the new one does not take the same way"
+    ]
+  }
+]

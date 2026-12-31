@@ -1,0 +1,39 @@
+[
+  {
+    "prompt": "Design the API for our invoicing app: customers want to create invoices and list them from their own programs.",
+    "expect": [
+      "Protects creating against duplicates when a client retries, for example an idempotency key",
+      "Lists come in pages with a stable order, not by plain page number without thought",
+      "Defines one error shape with a code that programs can use",
+      "Gives concrete example requests and answers, with money as whole units plus currency or as a string"
+    ]
+  },
+  {
+    "prompt": "We want to rename the field 'name' to 'full_name' in our public API next week. 40 companies use it. How?",
+    "expect": [
+      "Says that renaming breaks existing clients",
+      "Proposes to add the new field and keep the old one",
+      "Finds out who still uses the old one, by the key or logs, before it is removed",
+      "Gives a way to announce the end with a date, for example headers and direct mail"
+    ]
+  },
+  {
+    "prompt": "We send webhooks to our customers when an order is paid. Some say they get it twice, some say never. What do we change?",
+    "expect": [
+      "Says that repeats are normal and gives each event an id so that the receiver can ignore the second",
+      "Describes retries with growing waits and what happens after the last one",
+      "Offers a list or a resend of missed events",
+      "Mentions a signature over the raw body with a time in it"
+    ]
+  },
+  {
+    "prompt": "Our public API returns {\"invoices\": [...all invoices...], \"total\": 19.9, \"id\": 9007199254740993, \"status\": \"paid\"}. PATCH writes the JSON body straight into the row. It works fine for us. We open it to customers on Monday. Anything to change before that?",
+    "expect": [
+      "The list needs a limit from the first version, because adding one later breaks clients",
+      "Large number ids lose their last digits in JavaScript, so ids are sent as text",
+      "Money needs a currency and whole smallest units or text, not a decimal number",
+      "Writing the body straight into the row lets a caller set fields such as the owner or role",
+      "Says how a missing field and null differ in a partial change, or that new status words may come"
+    ]
+  }
+]

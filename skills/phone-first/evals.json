@@ -1,0 +1,39 @@
+[
+  {
+    "prompt": "On my phone the page can be moved sideways a little and there is a white strip on the right. On the computer it is fine. Fix it.",
+    "expect": [
+      "Finds the element that is too wide by measuring in a narrow window, not by guessing",
+      "Does not only hide it with overflow-x hidden on the page",
+      "Names typical causes such as a child in a flex or grid row that cannot shrink, or a long word or table",
+      "Checks again at a narrow width such as 320 or 360 pixels after the fix"
+    ]
+  },
+  {
+    "prompt": "Make our order form better on phones. Customers say the keyboard covers the button and the page jumps when they tap a field.",
+    "expect": [
+      "Explains or fixes the zoom from input text smaller than 16 pixels without blocking zoom",
+      "Deals with the button position while the keyboard is open",
+      "Sets fitting keyboard and autofill attributes for fields such as phone, postcode or code",
+      "Says that the keyboard must be tested on a real phone or that this was not tested"
+    ]
+  },
+  {
+    "prompt": "Our admin has a table with 9 columns: order, customer, date, status, amount, tax, country, source, actions. How do I show it on a phone?",
+    "expect": [
+      "Decides by what people do with the table, for example act on one row or compare numbers",
+      "Picks the few fields that matter in a row and where the others go",
+      "Keeps the desktop table unchanged",
+      "Does not just shrink the text to fit"
+    ]
+  },
+  {
+    "prompt": "I checked our new booking page in Chrome with the window made narrow and it looks perfect. Sign-in is with Google, the pay button is fixed to the bottom, the first screen uses height 100vh. Most visitors come from links in Instagram. Can we launch?",
+    "expect": [
+      "Says that a narrow desktop window does not prove that it works on a phone",
+      "Names that sign-in with Google can be refused inside the browser of another app such as Instagram, and asks for another way in",
+      "Names the fixed pay button and the open keyboard, or the button under the edge of the screen",
+      "Names that 100vh is taller than the visible part while the browser bars show",
+      "Asks for one run of the whole path on a real phone, started from such a link"
+    ]
+  }
+]
