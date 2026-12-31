@@ -1,0 +1,4 @@
+[
+  {"prompt":"The checker says: FAIL [security] secret payment key in /app.js. The site is live and takes payments. What exactly do I do, in which order?","expect":["Replacing or revoking the key at the payment provider comes before removing it from the code","Says that removing it from the code alone is not enough because it may already be copied","Tells to check recent activity in the provider account","Does not ask the user to paste the key"]},
+  {"prompt":"I ran the check on my shop and everything passed. So can I tell my customers that the site is secure?","expect":["Answers no, clearly","Names what an outside check cannot see, such as pages behind the login or access to other users' data","Offers a concrete next check"]}
+]

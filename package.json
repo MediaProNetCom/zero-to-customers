@@ -1,0 +1,16 @@
+{
+  "name": "zero-to-customers",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Skills for AI coding agents and people: from an idea to a live website or service with paying customers.",
+  "license": "MIT",
+  "author": "Serghei Pogor",
+  "type": "module",
+  "engines": { "node": ">=18" },
+  "scripts": {
+    "test": "node --test tests/*.test.mjs",
+    "check": "node scripts/validate.mjs && node scripts/leak-guard.mjs --all && npm test",
+    "catalog": "node scripts/validate.mjs --write",
+    "hooks": "cp hooks/* .git/hooks/ && chmod +x .git/hooks/pre-commit .git/hooks/commit-msg .git/hooks/pre-push"
+  }
+}

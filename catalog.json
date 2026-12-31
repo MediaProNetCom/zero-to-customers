@@ -1,0 +1,64 @@
+{
+  "stages": [
+    {
+      "id": "start",
+      "name": "Start here"
+    },
+    {
+      "id": "idea",
+      "name": "Idea"
+    },
+    {
+      "id": "plan",
+      "name": "Plan"
+    },
+    {
+      "id": "design",
+      "name": "Design"
+    },
+    {
+      "id": "build",
+      "name": "Build"
+    },
+    {
+      "id": "check",
+      "name": "Check"
+    },
+    {
+      "id": "secure",
+      "name": "Security"
+    },
+    {
+      "id": "live",
+      "name": "Go live"
+    },
+    {
+      "id": "found",
+      "name": "Get found"
+    },
+    {
+      "id": "sell",
+      "name": "Sell"
+    },
+    {
+      "id": "run",
+      "name": "Run"
+    }
+  ],
+  "skills": [
+    {
+      "name": "start",
+      "stage": "start",
+      "description": "Use when someone wants to build, launch, improve or sell a website, web app, shop or online service and it is not clear what to do next. Also for 'where do I start', 'what is missing', 'is my project ready for customers', 'review my whole project', or when several other skills could fit.",
+      "title": "Find your next step",
+      "path": "skills/start"
+    },
+    {
+      "name": "site-check",
+      "stage": "start",
+      "description": "Use when a website is online and someone asks if it is safe, fast, findable or ready to launch, wants an audit or a health check, sees 'my site is not on Google', 'mails go to spam' or 'is my key exposed', or after a deploy to see that nothing broke.",
+      "title": "Check a live website",
+      "path": "skills/site-check"
+    }
+  ]
+}

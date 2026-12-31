@@ -1,0 +1,4 @@
+[
+  {"prompt":"I want to sell online yoga classes to people with back pain. I have nothing yet, only the idea. I was going to order a logo first. What should I do?","expect":["Names one single next step, not a long equal list","That step tests whether people want it before anything is built or designed","Says that the logo can wait, once and politely","The whole answer is short enough to read in about a minute"]},
+  {"prompt":"My web app is online since March. 400 people visit each month, 3 signed up, nobody paid. I plan to add a mobile app and dark mode. What next?","expect":["Points at the step from visitor to signup as the weakest","Recommends working on the landing page or message before new features","Gives one next step first and at most three later ones","Does not invent facts about the app"]}
+]

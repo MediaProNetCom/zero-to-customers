@@ -1,0 +1,13 @@
+[
+  {"id":"start","name":"Start here","skills":["start","site-check"]},
+  {"id":"idea","name":"Idea","skills":["idea-check","competitor-research","customer-interviews","pricing-model"]},
+  {"id":"plan","name":"Plan","skills":["product-plan","choose-stack","site-map","data-model"]},
+  {"id":"design","name":"Design","skills":["brand-basics","design-direction","phone-first","accessibility"]},
+  {"id":"build","name":"Build","skills":["project-setup","login-and-accounts","database-changes","payments","email-sending","file-uploads","admin-area","api-design"]},
+  {"id":"check","name":"Check","skills":["testing","speed"]},
+  {"id":"secure","name":"Security","skills":["security-review","secrets-safety","access-rights","privacy-and-legal","spam-and-abuse"]},
+  {"id":"live","name":"Go live","skills":["deploy","zero-downtime","domain-and-dns","backups"]},
+  {"id":"found","name":"Get found","skills":["search-basics","ai-search","launch-sites","content-plan"]},
+  {"id":"sell","name":"Sell","skills":["landing-page","pricing-page","onboarding","email-delivery","ab-testing","analytics"]},
+  {"id":"run","name":"Run","skills":["monitoring","incident","customer-support","cost-control"]}
+]
