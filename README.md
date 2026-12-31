@@ -72,6 +72,6 @@ Skills are instructions that an agent follows, so read them before you use them,
 
 Ideas and corrections are welcome: see [CONTRIBUTING.md](CONTRIBUTING.md).
 
-Made by Serghei Pogor, who also runs the startup directories [CodeTrendy](https://codetrendy.com), [MediaProNet](https://mediapronet.com) and [SitePatent](https://sitepatent.com).
+Made by Serghei Pogor, who also runs the startup directories [CodeTrendy](https://codetrendy.com/?utm_source=zero-to-customers), [MediaProNet](https://mediapronet.com/?utm_source=zero-to-customers) and [SitePatent](https://sitepatent.com/?utm_source=zero-to-customers).
 
 [MIT license](LICENSE).
